@@ -1,0 +1,22 @@
+{
+"type": "FeatureCollection",
+"name": "ecoles",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_id": "4462374590", "code": 2082, "fclass": "school", "name": "lycée Palmarin" }, "geometry": { "type": "Point", "coordinates": [ -16.7690973, 14.0313011 ] } },
+{ "type": "Feature", "properties": { "osm_id": "5473983266", "code": 2082, "fclass": "school", "name": null }, "geometry": { "type": "Point", "coordinates": [ -16.6806321, 14.0439128 ] } },
+{ "type": "Feature", "properties": { "osm_id": "5473983267", "code": 2082, "fclass": "school", "name": "École Maternelle" }, "geometry": { "type": "Point", "coordinates": [ -16.6813075, 14.0435914 ] } },
+{ "type": "Feature", "properties": { "osm_id": "5732809519", "code": 2082, "fclass": "school", "name": "Lycée Technique de Fatick" }, "geometry": { "type": "Point", "coordinates": [ -16.4023354, 14.3508225 ] } },
+{ "type": "Feature", "properties": { "osm_id": "6271096012", "code": 2082, "fclass": "school", "name": "Ecole arabe" }, "geometry": { "type": "Point", "coordinates": [ -16.6357349, 14.1497297 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11452319501", "code": 2082, "fclass": "school", "name": "École primaire Renoit Warnotte de Djifer" }, "geometry": { "type": "Point", "coordinates": [ -16.7615755, 13.9384959 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11452327682", "code": 2082, "fclass": "school", "name": "École arabe Aita Malick Faye" }, "geometry": { "type": "Point", "coordinates": [ -16.7622182, 13.9348164 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11462448525", "code": 2082, "fclass": "school", "name": "CEM mar fafako" }, "geometry": { "type": "Point", "coordinates": [ -16.6445217, 14.0488727 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11462492538", "code": 2082, "fclass": "school", "name": "École primaire de ndagane village" }, "geometry": { "type": "Point", "coordinates": [ -16.7039431, 14.0757477 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11462518795", "code": 2082, "fclass": "school", "name": "École élémentaire" }, "geometry": { "type": "Point", "coordinates": [ -16.6756207, 14.0433461 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11462862684", "code": 2082, "fclass": "school", "name": "École franco arabe" }, "geometry": { "type": "Point", "coordinates": [ -16.7031058, 14.0755515 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11462877517", "code": 2082, "fclass": "school", "name": "Lycée Île de Mar" }, "geometry": { "type": "Point", "coordinates": [ -16.6650308, 14.044329 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11462886651", "code": 2082, "fclass": "school", "name": "École Franco Arabe de Mar Fafaco" }, "geometry": { "type": "Point", "coordinates": [ -16.6436888, 14.05528 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11508352185", "code": 2082, "fclass": "school", "name": "Jardin d'enfants" }, "geometry": { "type": "Point", "coordinates": [ -16.7627163, 13.9335339 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11508365078", "code": 2082, "fclass": "school", "name": "École Franco arabe" }, "geometry": { "type": "Point", "coordinates": [ -16.7629756, 13.9381952 ] } }
+]
+}
